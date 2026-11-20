@@ -156,6 +156,7 @@ LeetCode-Solutions/
 | [0503-next-greater-element-ii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0542-01-matrix](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0542-01-matrix/) | Medium |
 | [0695-max-area-of-island](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0695-max-area-of-island/) | Medium |
+| [0706-design-hashmap](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0706-design-hashmap/) | Easy |
 | [0733-flood-fill](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0733-flood-fill/) | Easy |
 | [0739-daily-temperatures](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0739-daily-temperatures/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0746-min-cost-climbing-stairs/) | Easy |
@@ -306,6 +307,7 @@ LeetCode-Solutions/
 | [0203-remove-linked-list-elements](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0237-delete-node-in-a-linked-list](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 | [0328-odd-even-linked-list](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0328-odd-even-linked-list/) | Medium |
+| [0706-design-hashmap](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0706-design-hashmap/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 ## Hash Table
@@ -317,6 +319,7 @@ LeetCode-Solutions/
 | [0142-linked-list-cycle-ii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0433-minimum-genetic-mutation](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0433-minimum-genetic-mutation/) | Medium |
+| [0706-design-hashmap](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0706-design-hashmap/) | Easy |
 | [0752-open-the-lock](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0752-open-the-lock/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0904-fruit-into-baskets/) | Medium |
 | [2405-optimal-partition-of-string](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/2405-optimal-partition-of-string/) | Medium |
@@ -431,6 +434,7 @@ LeetCode-Solutions/
 | ------- | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [0706-design-hashmap](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0706-design-hashmap/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -470,4 +474,8 @@ LeetCode-Solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0706-design-hashmap](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0706-design-hashmap/) | Easy |
 <!---LeetCode Topics End-->
