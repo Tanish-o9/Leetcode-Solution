@@ -168,6 +168,7 @@ LeetCode-Solutions/
 | [0752-open-the-lock](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0752-open-the-lock/) | Medium |
 | [0860-lemonade-change](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0860-lemonade-change/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0904-fruit-into-baskets/) | Medium |
+| [0931-minimum-falling-path-sum](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [0980-unique-paths-iii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0980-unique-paths-iii/) | Hard |
 | [0994-rotting-oranges](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0994-rotting-oranges/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1004-max-consecutive-ones-iii/) | Medium |
@@ -188,6 +189,7 @@ LeetCode-Solutions/
 | [0542-01-matrix](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0542-01-matrix/) | Medium |
 | [0695-max-area-of-island](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0733-flood-fill/) | Easy |
+| [0931-minimum-falling-path-sum](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [0980-unique-paths-iii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0980-unique-paths-iii/) | Hard |
 | [0994-rotting-oranges](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0994-rotting-oranges/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
@@ -215,6 +217,7 @@ LeetCode-Solutions/
 | [0542-01-matrix](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0542-01-matrix/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
+| [0931-minimum-falling-path-sum](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
