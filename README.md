@@ -176,6 +176,7 @@ LeetCode-Solutions/
 | [1091-shortest-path-in-binary-matrix](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1306-jump-game-iii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1306-jump-game-iii/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
+| [1463-cherry-pickup-ii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/2658-maximum-number-of-fish-in-a-grid/) | Medium |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 ## Matrix
@@ -193,6 +194,7 @@ LeetCode-Solutions/
 | [0980-unique-paths-iii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0980-unique-paths-iii/) | Hard |
 | [0994-rotting-oranges](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0994-rotting-oranges/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1463-cherry-pickup-ii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/2658-maximum-number-of-fish-in-a-grid/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -218,6 +220,7 @@ LeetCode-Solutions/
 | [0746-min-cost-climbing-stairs](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0931-minimum-falling-path-sum/) | Medium |
+| [1463-cherry-pickup-ii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
