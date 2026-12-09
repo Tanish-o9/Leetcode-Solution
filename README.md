@@ -140,6 +140,7 @@ LeetCode-Solutions/
 | [0031-next-permutation](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0031-next-permutation/) | Medium |
 | [0040-combination-sum-ii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0040-combination-sum-ii/) | Medium |
 | [0045-jump-game-ii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0045-jump-game-ii/) | Medium |
+| [0049-group-anagrams](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
 | [0051-n-queens](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0051-n-queens/) | Hard |
 | [0055-jump-game](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0055-jump-game/) | Medium |
 | [0063-unique-paths-ii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0063-unique-paths-ii/) | Medium |
@@ -300,6 +301,7 @@ LeetCode-Solutions/
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0414-third-maximum-number](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0414-third-maximum-number/) | Easy |
 | [0455-assign-cookies](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0455-assign-cookies/) | Easy |
@@ -335,6 +337,7 @@ LeetCode-Solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0049-group-anagrams](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
 | [0127-word-ladder](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0127-word-ladder/) | Hard |
 | [0141-linked-list-cycle](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0142-linked-list-cycle-ii/) | Medium |
@@ -350,6 +353,7 @@ LeetCode-Solutions/
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0022-generate-parentheses/) | Medium |
+| [0049-group-anagrams](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
 | [0127-word-ladder](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0127-word-ladder/) | Hard |
 | [0151-reverse-words-in-a-string](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0208-implement-trie-prefix-tree/) | Medium |
