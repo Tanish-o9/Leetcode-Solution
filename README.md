@@ -145,6 +145,7 @@ LeetCode-Solutions/
 | [0055-jump-game](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0055-jump-game/) | Medium |
 | [0063-unique-paths-ii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0064-minimum-path-sum/) | Medium |
+| [0074-search-a-2d-matrix](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0078-subsets](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0078-subsets/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0120-triangle](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0120-triangle/) | Medium |
@@ -186,6 +187,7 @@ LeetCode-Solutions/
 | ------- | ------- |
 | [0063-unique-paths-ii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0064-minimum-path-sum/) | Medium |
+| [0074-search-a-2d-matrix](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0130-surrounded-regions](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0200-number-of-islands/) | Medium |
 | [0419-battleships-in-a-board](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0419-battleships-in-a-board/) | Medium |
@@ -283,6 +285,7 @@ LeetCode-Solutions/
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0074-search-a-2d-matrix](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0098-validate-binary-search-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
