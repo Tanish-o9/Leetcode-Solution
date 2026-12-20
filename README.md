@@ -206,6 +206,7 @@ LeetCode-Solutions/
 | [0002-add-two-numbers](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0002-add-two-numbers/) | Medium |
 | [0062-unique-paths](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0070-climbing-stairs/) | Easy |
+| [1922-count-good-numbers](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1922-count-good-numbers/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -396,6 +397,7 @@ LeetCode-Solutions/
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0002-add-two-numbers/) | Medium |
 | [0203-remove-linked-list-elements](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0203-remove-linked-list-elements/) | Easy |
+| [1922-count-good-numbers](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1922-count-good-numbers/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
