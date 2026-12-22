@@ -363,6 +363,7 @@ LeetCode-Solutions/
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0022-generate-parentheses/) | Medium |
 | [0049-group-anagrams](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
+| [0058-length-of-last-word](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0058-length-of-last-word/) | Easy |
 | [0079-word-search](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0079-word-search/) | Medium |
 | [0127-word-ladder](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0127-word-ladder/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0131-palindrome-partitioning/) | Medium |
