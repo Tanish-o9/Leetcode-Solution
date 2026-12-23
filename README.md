@@ -371,6 +371,7 @@ LeetCode-Solutions/
 | [0208-implement-trie-prefix-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0433-minimum-genetic-mutation](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0752-open-the-lock](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0752-open-the-lock/) | Medium |
+| [1328-break-a-palindrome](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1328-break-a-palindrome/) | Medium |
 | [2405-optimal-partition-of-string](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/2405-optimal-partition-of-string/) | Medium |
 | [3340-check-balanced-string](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/3340-check-balanced-string/) | Easy |
 ## Greedy
@@ -380,6 +381,7 @@ LeetCode-Solutions/
 | [0055-jump-game](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0055-jump-game/) | Medium |
 | [0455-assign-cookies](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0455-assign-cookies/) | Easy |
 | [0860-lemonade-change](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0860-lemonade-change/) | Easy |
+| [1328-break-a-palindrome](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1328-break-a-palindrome/) | Medium |
 | [2405-optimal-partition-of-string](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/2405-optimal-partition-of-string/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
