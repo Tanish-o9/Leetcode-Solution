@@ -362,6 +362,7 @@ LeetCode-Solutions/
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0006-zigzag-conversion](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0006-zigzag-conversion/) | Medium |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0022-generate-parentheses/) | Medium |
 | [0049-group-anagrams](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
