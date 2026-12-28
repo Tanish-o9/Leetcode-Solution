@@ -333,6 +333,7 @@ LeetCode-Solutions/
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0002-add-two-numbers/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
+| [0024-swap-nodes-in-pairs](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
@@ -413,6 +414,7 @@ LeetCode-Solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0002-add-two-numbers/) | Medium |
+| [0024-swap-nodes-in-pairs](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0203-remove-linked-list-elements](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [1922-count-good-numbers](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1922-count-good-numbers/) | Medium |
 ## Backtracking
