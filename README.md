@@ -54,6 +54,7 @@ LeetCode-Solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0079-word-search/) | Medium |
+| [0094-binary-tree-inorder-traversal](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0098-validate-binary-search-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0110-balanced-binary-tree/) | Easy |
@@ -250,6 +251,7 @@ LeetCode-Solutions/
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0098-validate-binary-search-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0110-balanced-binary-tree/) | Easy |
@@ -271,6 +273,7 @@ LeetCode-Solutions/
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0098-validate-binary-search-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0110-balanced-binary-tree/) | Easy |
@@ -449,6 +452,7 @@ LeetCode-Solutions/
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0739-daily-temperatures](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0739-daily-temperatures/) | Medium |
