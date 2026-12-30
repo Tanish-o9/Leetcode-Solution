@@ -212,6 +212,7 @@ LeetCode-Solutions/
 | [0062-unique-paths](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0070-climbing-stairs/) | Easy |
 | [1922-count-good-numbers](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1922-count-good-numbers/) | Medium |
+| [2235-add-two-integers](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/2235-add-two-integers/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
