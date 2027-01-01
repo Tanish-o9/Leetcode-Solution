@@ -80,6 +80,7 @@ LeetCode-Solutions/
 | [0797-all-paths-from-source-to-target](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0841-keys-and-rooms/) | Medium |
+| [0938-range-sum-of-bst](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1306-jump-game-iii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1306-jump-game-iii/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/2658-maximum-number-of-fish-in-a-grid/) | Medium |
@@ -270,6 +271,7 @@ LeetCode-Solutions/
 | [0700-search-in-a-binary-search-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [0938-range-sum-of-bst](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0938-range-sum-of-bst/) | Easy |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/3319-k-th-largest-perfect-subtree-size-in-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -292,6 +294,7 @@ LeetCode-Solutions/
 | [0700-search-in-a-binary-search-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [0938-range-sum-of-bst](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0938-range-sum-of-bst/) | Easy |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/3319-k-th-largest-perfect-subtree-size-in-binary-tree/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -307,6 +310,7 @@ LeetCode-Solutions/
 | [0700-search-in-a-binary-search-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [0938-range-sum-of-bst](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/Tanish-o9/Leetcode-Solution/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
